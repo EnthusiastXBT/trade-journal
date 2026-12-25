@@ -1,0 +1,10 @@
+buy_date,coin,why,wrong_if,dollars,buy_price,sell_date,sell_price
+2025-10-10,SOL,it always comes back,,500,188.43,,59.35
+2025-11-04,SOL,,,1000,155.03,,59.35
+2025-11-21,SOL,,,2000,128.68,,59.35
+2026-02-05,SOL,,,4000,78.35,,59.35
+2025-07-10,BTC,new high,closes under 105000,1000,116010,2025-07-21,117380.36
+2025-08-11,ETH,new high,closes under 3800,1000,4223.22,2025-08-22,4832.07
+2025-09-18,XRP,a friend told me,,800,3.0735,2025-12-01,2.0297
+2025-12-03,BTC,win it back,,1600,93429.95,2026-02-02,78738.61
+2026-04-07,BTC,above the 50-day line,closes under 66000,1000,71924.22,2026-04-21,76336.15
