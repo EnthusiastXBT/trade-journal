@@ -51,4 +51,4 @@ How much would I have if I had not done it?
 Then write one rule against it, 12 words at most.
 ```
 
-Made with Claude Code by [@alpha404ai](https://x.com/alpha404ai).
+Made with Claude Code by [@EnthusiastXBT](https://x.com/EnthusiastXBT).
